@@ -1,6 +1,6 @@
 # Lorenzo Lodigiani
 
-Builder, Entrepreneur, geek, Triathlete.
+Builder, Entrepreneur, Geek, Triathlete.
 
 ## Now
 
