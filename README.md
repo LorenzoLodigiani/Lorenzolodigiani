@@ -19,6 +19,6 @@ Also two companies in stealth. Most of my repos are private for now: I'll tell y
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/lorenzo-lodigiani/) · [plancia.xyz](https://plancia.xyz) · [X] (@LorenzoLod3255)
+[LinkedIn](https://www.linkedin.com/in/lorenzo-lodigiani/) · [plancia.xyz](https://plancia.xyz) · [X](https://x.com/LorenzoLodigia2)
 
 <sub>Written by an agent, edited by me. Or the other way around.</sub>
